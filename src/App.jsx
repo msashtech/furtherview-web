@@ -16,7 +16,13 @@ export default function App() {
       {/* Header */}
       <header className="bg-[#073E40] text-white py-4 px-6 sticky top-0 z-50">
         <div className="max-w-6xl mx-auto flex justify-between items-center">
-          <div className="text-xl font-bold tracking-wide">FurtherView</div>
+          <a href="#" className="flex items-center">
+            <img 
+              src="/furtherview-logo.png" 
+              alt="FurtherView Customer Experience Assurance" 
+              className="h-10 w-auto object-contain brightness-0 invert" 
+            />
+          </a>
           <nav className="hidden md:flex gap-6 text-sm font-medium">
             <a href="#services" className="hover:text-[#478C8B] transition">Services</a>
             <a href="#how-it-works" className="hover:text-[#478C8B] transition">How It Works</a>
@@ -150,10 +156,16 @@ export default function App() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#252C30] text-white/70 py-8 px-6 text-xs text-center mt-auto">
-        <p className="font-bold text-white text-base mb-2">FurtherView</p>
-        <p className="mb-4">Your business. Through your customers’ eyes.</p>
-        <div className="flex justify-center gap-4 mb-4">
+      <footer className="bg-[#252C30] text-white/70 py-10 px-6 text-xs text-center mt-auto">
+        <div className="flex justify-center mb-6">
+           <img 
+              src="/furtherview-logo.png" 
+              alt="FurtherView" 
+              className="h-8 w-auto object-contain brightness-0 invert opacity-80" 
+            />
+        </div>
+        <p className="mb-6 font-medium tracking-wide">Your business. Through your customers’ eyes.</p>
+        <div className="flex justify-center gap-6 mb-6 text-sm">
           <a href="#" className="hover:text-white transition">Privacy Notice</a>
           <a href="#" className="hover:text-white transition">Terms & Conditions</a>
           <a href="mailto:furtherviewuk@gmail.com" className="hover:text-white transition">furtherviewuk@gmail.com</a>

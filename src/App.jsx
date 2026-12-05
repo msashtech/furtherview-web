@@ -161,7 +161,7 @@ export default function App() {
            <img 
               src="/furtherview-logo.png" 
               alt="FurtherView" 
-              className="h-8 w-auto object-contain brightness-0 invert opacity-80" 
+              className="h-12 md:h-14 w-auto object-contain brightness-0 invert opacity-80" 
             />
         </div>
         <p className="mb-6 font-medium tracking-wide">Your business. Through your customers’ eyes.</p>

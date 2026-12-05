@@ -20,7 +20,7 @@ export default function App() {
             <img 
               src="/furtherview-logo.png" 
               alt="FurtherView Customer Experience Assurance" 
-              className="h-10 w-auto object-contain brightness-0 invert" 
+              className="h-14 md:h-16 w-auto object-contain brightness-0 invert" 
             />
           </a>
           <nav className="hidden md:flex gap-6 text-sm font-medium">
